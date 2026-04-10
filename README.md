@@ -1,4 +1,4 @@
-# 🌤️ Weather API Data Analysis (Python for Beginners)
+# Weather API Data Analysis (Python for Beginners)
 
 A beginner-friendly Python project that shows you how to fetch real-time data from a free API, organise it with pandas, and visualise it using matplotlib step by step.
 
@@ -8,7 +8,7 @@ Built as part of my Python learning journey and shared for anyone who wants to l
 
 ---
 
-## 🎯 What You Will Learn
+## What You Will Learn
 
 - How to call a real API using Python  
 - How to extract and organise JSON data into a pandas DataFrame  
@@ -17,7 +17,7 @@ Built as part of my Python learning journey and shared for anyone who wants to l
 
 ---
 
-## 🛠️ What The Script Does
+## What The Script Does
 
 - Fetches weather data for the past 7 days using a free API  
 - Extracts temperature data (max and min)  
@@ -27,7 +27,7 @@ Built as part of my Python learning journey and shared for anyone who wants to l
 
 ---
 
-## 📦 Libraries Used
+## Libraries Used
 
 - `requests` — fetches data from the API  
 - `pandas` — structures the data into a readable format  
@@ -36,7 +36,7 @@ Built as part of my Python learning journey and shared for anyone who wants to l
 
 ---
 
-## 🚀 How To Run
+## How To Run
 
 1. Install dependencies:
    pip install -r requirements.txt
@@ -53,7 +53,7 @@ Built as part of my Python learning journey and shared for anyone who wants to l
 
 ---
 
-## 📁 Output
+## Output
 
 - 📄 CSV data file saved in `/data`
 - 📊 Weather chart saved in `/output`
