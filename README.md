@@ -2,7 +2,7 @@
 
 A beginner-friendly Python project that shows you how to fetch real-time data from a free API, organise it with pandas, and visualise it using matplotlib step by step.
 
-👉 No API key required, just run and learn.
+**No API key required, just run and learn.**
 
 Built as part of my Python learning journey and shared for anyone who wants to learn the same.
 
@@ -60,7 +60,7 @@ Built as part of my Python learning journey and shared for anyone who wants to l
 
 ---
 
-## 💡 Why This Project Is Great For Beginners
+## Why This Project Is Great For Beginners
 
 Most Python tutorials teach you with fake or static data.
 This project uses a real live API — meaning every time you 
